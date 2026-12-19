@@ -1,12 +1,12 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Generative UI blog client for Nostr",
   "homepage": "https://github.com/moshi2dev/bikkuri.blog",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/moshi2dev/bikkuri.blog/releases/download/desktop-v0.1.4/bikkuri.blog_0.1.4_x64-setup.exe#/dl.7z",
-      "hash": "2d41470220f8bd13199742b2c6e5fb4e6713e0068f339125e3c16685a69fe3f3"
+      "url": "https://github.com/moshi2dev/bikkuri.blog/releases/download/desktop-v0.1.5/bikkuri.blog_0.1.5_x64-setup.exe#/dl.7z",
+      "hash": "00e2dcb841186c682c4ab165e8af3caea1b902f08ee7bc8851adb10508ff01b9"
     }
   },
   "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
